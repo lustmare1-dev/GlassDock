@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="transparent">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="stage" class="stage">
+    <div id="tooltip" class="tooltip hidden"></div>
+
+    <nav id="dock" class="dock visible">
+      <button id="winBtn" class="dock-item win-btn" data-label="Меню Windows">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M3 5.55 10.35 4.5v7.05H3V5.55zm8.4-1.2L21 3v8.55h-9.6V4.35zM3 12.6h7.35v7.05L3 18.6v-6zm8.4 0H21V21l-9.6-1.35V12.6z"/>
+        </svg>
+      </button>
+
+      <div class="divider"></div>
+      <div id="pinnedList" class="app-group"></div>
+      <div id="runningDivider" class="divider hidden"></div>
+      <div id="runningList" class="app-group"></div>
+      <div class="divider"></div>
+
+      <button id="trayBtn" class="dock-item sys-btn" data-label="Трей">
+        <svg class="tray-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 15l6-6 6 6"/>
+        </svg>
+      </button>
+
+      <button id="volBtn" class="dock-item sys-btn" data-label="Громкость">
+        <svg id="volIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+        </svg>
+      </button>
+
+      <div id="clockBox" class="clock-box">
+        <span id="clockTime" class="clock-time">00:00</span>
+        <span id="clockDate" class="clock-date">01.01</span>
+      </div>
+
+      <div class="divider"></div>
+
+      <button id="exitBtn" class="dock-item exit-btn" data-label="Закрыть док">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+             stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </nav>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
